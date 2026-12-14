@@ -1,0 +1,10 @@
+VeriPaketi_2023232454
+
+Bu paket SİZE ÖZELDİR; başkasının paketini kullanmayın.
+
+1) GitHub'da kendi deponuza girin: Add file > Upload files.
+2) Bu klasörün içindeki 'modules' klasörünü ve 'ogrenci_kimligi.json' dosyasını sürükleyip bırakın (OKU_BENI.txt'yi yüklemeyin).
+   Mevcut klasörlerle birleşir, hiçbir şey silinmez. Sonra Commit changes deyin.
+3) Ardından depodaki README.md dosyasında Adım 2'nin kontrolünü yapın ve diğer adımları izleyin.
+
+Önemli: dosyaların içeriğini değiştirmeyin. Test betiği, modelinizin bu pakete ait veriyle eğitilip eğitilmediğini kontrol eder.
