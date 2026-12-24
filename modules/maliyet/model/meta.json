@@ -1,0 +1,93 @@
+{
+  "modul": "maliyet",
+  "baslik": "İnşaat Maliyet Tahmini",
+  "gorev": "regresyon",
+  "hedef": "toplam_maliyet_TL",
+  "birim": "TL",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "alan_m2",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 300.0,
+      "max": 3496.0,
+      "medyan": 1832.0
+    },
+    {
+      "ad": "kat_sayisi",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2.0,
+      "max": 15.0,
+      "medyan": 8.0
+    },
+    {
+      "ad": "insaat_yili",
+      "tip": "sayi",
+      "tamsayi": true,
+      "min": 2015.0,
+      "max": 2024.0,
+      "medyan": 2019.0
+    },
+    {
+      "ad": "zemin_sinifi",
+      "tip": "kategori",
+      "secenekler": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "varsayilan": "A"
+    },
+    {
+      "ad": "sehir",
+      "tip": "kategori",
+      "secenekler": [
+        "Adana",
+        "Ankara",
+        "Antalya",
+        "Bursa",
+        "Konya",
+        "Mersin",
+        "İstanbul",
+        "İzmir"
+      ],
+      "varsayilan": "İzmir"
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 12882957.434406316,
+    "rmse": 18807279.1898044,
+    "r2": 0.9224197612085119
+  },
+  "taban": {
+    "mae": 55614741.28125,
+    "rmse": 67805053.76861894,
+    "r2": -0.008377851812136683
+  },
+  "algoritma": "Gradient Boosting Regressor (TransformedTargetRegressor log1p)",
+  "parametreler": {
+    "secili_aday": "gb_log",
+    "log_hedef": true,
+    "random_state": 42,
+    "n_estimators": 250,
+    "learning_rate": 0.05,
+    "max_depth": 4,
+    "subsample": 0.8,
+    "min_samples_leaf": 3
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Eğitim verisi yapay (simüle) 400 kayıtlık setten oluştuğu için gerçek şantiye fiyatlaması, ani enflasyon şokları veya özel ihale koşullarında sapma gösterebilir.",
+    "Eğitimde görülmeyen yeni şehir veya zemin sınıfı etiketlerinde OneHotEncoder bilinmeyen kategoriyi sıfırlayacağından, eğitim aralığı dışındaki alan ve kat değerlerinde güvenilirliği düşer."
+  ],
+  "veri_ozeti": "eed125fd2ceb5e684c4c890fd725f3e6b8190d531c622d1cd761fa0c3de7f90a",
+  "paket_no": 2023232454,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-24"
+}
