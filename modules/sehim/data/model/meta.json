@@ -1,0 +1,104 @@
+{
+  "modul": "sehim",
+  "baslik": "Kiriş Sehim Tahmini",
+  "gorev": "regresyon",
+  "hedef": "sehim_mm",
+  "birim": "mm",
+  "olcut": "r2",
+  "girdiler": [
+    {
+      "ad": "malzeme",
+      "tip": "kategori",
+      "secenekler": [
+        "Ahşap",
+        "Beton",
+        "Çelik"
+      ],
+      "varsayilan": "Çelik"
+    },
+    {
+      "ad": "kesit_tipi",
+      "tip": "kategori",
+      "secenekler": [
+        "Dikdörtgen",
+        "HEA",
+        "IPE",
+        "T-Kesit"
+      ],
+      "varsayilan": "T-Kesit"
+    },
+    {
+      "ad": "aciklik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 2.1,
+      "max": 12.0,
+      "medyan": 7.0
+    },
+    {
+      "ad": "yayili_yuk_kNm",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 5.2,
+      "max": 79.9,
+      "medyan": 41.7
+    },
+    {
+      "ad": "noktasal_yuk_kN",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.0,
+      "max": 149.7,
+      "medyan": 57.099999999999994
+    },
+    {
+      "ad": "kesit_genislik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.1,
+      "max": 0.4,
+      "medyan": 0.23
+    },
+    {
+      "ad": "kesit_yukseklik_m",
+      "tip": "sayi",
+      "tamsayi": false,
+      "min": 0.2,
+      "max": 0.8,
+      "medyan": 0.53
+    }
+  ],
+  "siniflar": null,
+  "cv": {
+    "mae": 5.280574812383318,
+    "rmse": 10.087107609297526,
+    "r2": 0.8215378432549091
+  },
+  "taban": {
+    "mae": 18.064560328124998,
+    "rmse": 23.926326829957606,
+    "r2": -0.004072080322299554
+  },
+  "algoritma": "Gradient Boosting Regressor (TransformedTargetRegressor log1p)",
+  "parametreler": {
+    "secili_aday": "gb_log",
+    "log_hedef": true,
+    "random_state": 42,
+    "n_estimators": 250,
+    "learning_rate": 0.05,
+    "max_depth": 4,
+    "subsample": 0.8,
+    "min_samples_leaf": 3
+  },
+  "n_egitim": 400,
+  "sinirlar": [
+    "Model atalet momenti (I) ve mesnet/süreklilik koşullarını doğrudan görmediğinden, eğitim seti dışındaki kesit geometrileri ve özel mesnet tiplerinde sehim tahmininde sapma oluşabilir.",
+    "Eğitimde görülmeyen malzeme veya kesit tipi etiketlerinde bilinmeyen kategori sıfırlanacağından, aşırı açıklık ya da yüksek noktasal yüklerde güvenilirliği düşer."
+  ],
+  "veri_ozeti": "53e8c1509b74f1fd86a9b3187636771afbeb2a78dd9d2c32a78bdbd7f34a2354",
+  "paket_no": 2023232454,
+  "sklearn_versiyonu": "1.6.1",
+  "pandas_versiyonu": "2.2.3",
+  "python_versiyonu": "3.13.18",
+  "tarih": "2026-12-24"
+}
